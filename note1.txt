@@ -1,0 +1,8 @@
+hii
+hello
+<<<<<<< HEAD
+hii sk
+=======
+welcome
+how are you?
+>>>>>>> yaksigaa
